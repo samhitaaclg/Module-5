@@ -31,6 +31,8 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
+<img width="1249" height="494" alt="image" src="https://github.com/user-attachments/assets/43337c75-d31d-4560-907e-e3537951f2ca" />
+
 ## Sample Output
+<img width="345" height="253" alt="image" src="https://github.com/user-attachments/assets/c12899b9-5394-4ad4-8b84-ba3d5c090107" />
 
